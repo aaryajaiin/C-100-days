@@ -2,6 +2,8 @@
 
 A structured 100-day journey through C programming, following the official curriculum from [Basic Coding with C](https://maitysoumik.github.io/basic-coding-with-c/).
 
+**Project period:** 15 August – 24 November
+
 ## Progress: Day 100 / 100 ✅
 
 | Day | Questions | Category |
